@@ -256,6 +256,8 @@ const portfolioCategories = {
     videos: [
       { id: "WErc62GzhsM", title: "Corporate 01" },
       { id: "vwe28f_y2wE", title: "Corporate 02" },
+      { id: "Nhal8lAI_KQ", title: "Appam Coast | Kharghar" },
+      { id: "7j_0GJoDDvg", title: "Pavithra Hospitality | Chembur-Mumbai" },
     ],
   },
   podcasts: {
@@ -275,6 +277,9 @@ const portfolioCategories = {
       "C6f8E897Pgs", "TEF_kYBcn8E", "qFTu9nRdU4g", "JpR_c36oMVk", "7OFueWiLLlY",
       "sCe94K_bnm8", "jHLsvVuJjOA",
       "m7iIL5hwqMs", // P2P Masterclass
+      // Added Dec 2026 from YTJobs portfolio (Shelf Life / 1 Finance / TurnsOut)
+      "lB2hb4MRDmg", "BLxS-CZJnJM",
+      "d1HmCpA6A8A", "N3tRqg4n6bc", "Tu9GtSPkVyY", "wl8FCp5-ftw",
     ].map((id) => ({ id, title: "" })),
   },
   reels: {
@@ -293,6 +298,12 @@ const portfolioCategories = {
       "BMGaHy_EHIE", "VjkcY20Mstc", "6jz5bsR_K1Y", "t22UviZExa0", "PuE7VjGMp9E",
       "awdqw_UwR5c", "Zvr6aU6OtNg", "J21RUmmnXTg", "QsJQr_BMj0U", "Mo__r1CWfhY",
       "HOQvqbb_H88", "OCUlIgneLBk", "osRTtRLqdTw",
+      // Added Dec 2026 (Panchanad shorts)
+      "V_zYlD6WOSU", "tv8D51CeYHw", "b1J8tPXwaag",
+      // Shelf Life shorts
+      "jGAqjnzSR88", "doevFvNdvWc", "n00plKEYmOg",
+      // Panchanad teasers
+      "6-e6IeLtBCk", "J29pb8e2wEw", "WRpIZnRbNtc",
     ].filter((id, i, all) => all.indexOf(id) === i).map((id, i) => ({ id, title: `Reel ${String(i + 1).padStart(2, "0")}` })),
   },
   vox: {
@@ -303,6 +314,8 @@ const portfolioCategories = {
       { id: "DHfRMLihR18", title: "Talking-head 01" },
       { id: "B3E1F0rJnLQ", title: "Talking-head 02" },
       { id: "78dqieABevk", title: "Talking-head 03" },
+      { id: "3Rhg4Y9Gy2g", title: "Why Are AI Stocks Falling? | India Macro Brief" },
+      { id: "ZXd5iNAnMDg", title: "TurnsOut | Launching Soon" },
     ],
   },
   "motion-saas": {
@@ -314,6 +327,9 @@ const portfolioCategories = {
       { id: "G2lRzDZn-l8", title: "Motion / SaaS 02" },
       { id: "xpSYZM_AHu0", title: "Motion / SaaS 03" },
       { id: "cIy0pgm-Ols", title: "Motion / SaaS 04" },
+      { id: "3V5yQj67EMU", title: "Page turn with motion graphic" },
+      { id: "efhfs_uM5_M", title: "Showreel intro" },
+      { id: "EyHAZt4rWeU", title: "26amFilms logo animation" },
     ],
   },
   "films-events": {
@@ -321,10 +337,12 @@ const portfolioCategories = {
     description: "Short films, event coverage, and summit recaps shaped around real moments and clean pacing.",
     vertical: false,
     videos: [
-      "ZZP_Iu7-WDM", "m6KB4kN_QbM", "-vlJUoQbtwA", "Isxq9P8E504", "EdSjfYVrhUQ",
+      "ZZP_Iu7-WDM", "m6KB4kN_QbM", "Isxq9P8E504", "EdSjfYVrhUQ",
       "IIwU7XFov2k", "svYKSIoeiRo", "Q1qr2MVY4n0", "Fi2gcCOsKB8", "UzKlWNRqCBk",
       "h-b5tiOmZe4", "BSoknwwVlFk", "RCM7WRrSq7g", "FqR_s40yWzE", "0iAgxWVzCzw",
       "kcP0ucpkWmM", "iVHeUf8ntwI",
+      // Added Dec 2026 from YTJobs portfolio: 360/VR
+      "gHq3Rm5vwGo", "iZ9BuaDfCF8", "4oEnkI2MLPw", "20V3WFSTr1k", "YHlXdOpIQls",
     ].map((id, i) => ({ id, title: `Films & Events ${String(i + 1).padStart(2, "0")}` })),
   },
 };
