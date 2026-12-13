@@ -312,7 +312,8 @@ const portfolioCategories = {
     vertical: false,
     videos: [
       { id: "DHfRMLihR18", title: "Talking-head 01" },
-      { id: "B3E1F0rJnLQ", title: "Talking-head 02" },
+      // Hidden temporarily (restore by removing the // on the next line)
+      // { id: "B3E1F0rJnLQ", title: "Talking-head 02" },
       { id: "78dqieABevk", title: "Talking-head 03" },
       { id: "3Rhg4Y9Gy2g", title: "Why Are AI Stocks Falling? | India Macro Brief" },
       { id: "ZXd5iNAnMDg", title: "TurnsOut | Launching Soon" },
